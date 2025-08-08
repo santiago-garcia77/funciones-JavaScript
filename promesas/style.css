@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+@media screen and (max-width: 500px) {
+  section {
+    padding: 10px;
+    font-size: 16px;
+  }
+}
+
+header {
+  width: 100%;
+  background-color: rgb(145, 227, 238); /* azul claro */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.titulo_principal {
+    text-align: center;
+    padding-top: 30px;  
+    font-size: 20px;
+    height: 80px;
+    width: 100%;
+    background-color: rgb(145, 227, 238);
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    height: 50px;
+    background-color: rgb(148, 148, 148);
+}
+
+.navegacion a {
+    text-align: center;
+    text-decoration: none;
+    color: rgb(158, 244, 247);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px; 
+}
+
+nav {
+    margin-top: 15px;
+}
+
+.navegacion a:hover {
+  color: #ffffff;
+}
+
+
+/* ====== Estilo para las secciones ====== */
+section {
+  
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+/* ====== Encabezados de cada sección ====== */
+section h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* ====== Campos de entrada ====== */
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* ====== Botones ====== */
+form button {
+  background-color: #007BFF; 
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* ====== Botón al pasar el mouse ====== */
+form button:hover {
+  background-color: #0056b3;
+}
+
+/* ====== Párrafos de resultados ====== */
+p {
+  margin-top: 10px;
+  color: #161616;
+}
+
+
+.footer{
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: rgb(255, 255, 255);
+}

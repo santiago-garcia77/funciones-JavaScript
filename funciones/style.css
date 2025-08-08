@@ -1,0 +1,145 @@
+/* ------------------------------
+   GENERAL
+------------------------------ */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ------------------------------
+   HEADER
+------------------------------ */
+header {
+  width: 100%;
+  background-color: rgb(145, 227, 238); /* azul claro */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.titulo_principal {
+    text-align: center;
+    padding-top: 25px;  
+    font-size: 20px;
+    background-color: rgb(145, 227, 238);
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    height: 50px;
+    background-color: rgb(148, 148, 148);
+}
+
+.navegacion a {
+    text-align: center;
+    text-decoration: none;
+    color: rgb(158, 244, 247);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px; 
+}
+
+nav {
+    margin-top: 15px;
+}
+
+.navegacion a:hover {
+  color: #ffffff;
+}
+
+/* ------------------------------
+   SECCIONES Y FORMULARIOS
+------------------------------ */
+main,
+section {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+form {
+  background-color: #40f5dd;
+  margin-top: 30px;
+  padding: 20px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+input[type="text"],
+select {
+  width: calc(50% - 10px);
+  padding: 10px;
+  margin: 5px 5px 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  background-color: rgb(7, 86, 97); /* azul claro */
+  color: #000000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: rgb(120, 207, 220); /* tono más oscuro */
+}
+
+p#resultado,
+p#resultadoCalculadora {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #020e02;
+  text-align: center;
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+.footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+}
+
+/* ------------------------------
+   RESPONSIVE
+------------------------------ */
+@media screen and (max-width: 500px) {
+  input[type="text"],
+  select {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .navegacion nav {
+    flex-direction: column;
+    align-items: center;
+  }
+}
